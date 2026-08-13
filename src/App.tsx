@@ -1,9 +1,10 @@
 import { useEffect } from 'react';
-import './App.css'
+// import './App.css'
 import Api from './core/Api/Api'
 import GoggleMap from './core/maps/GoggleMap/GoggleMap';
 import LeafletMap from './core/maps/GoggleMap/LeafletMap/LeafletMap';
 import NumberToWords from './core/NumberToWords/NumberToWords';
+import ItemsApp from './core/serverPractive/ItemsApp';
 
 function App() {
 
@@ -23,7 +24,8 @@ function App() {
       {/* <Api /> */}
       {/* <GoggleMap/> */}
       {/* <LeafletMap /> */}
-      <NumberToWords />
+      {/* <NumberToWords /> */}
+      <ItemsApp/>
     </>
   )
 }
