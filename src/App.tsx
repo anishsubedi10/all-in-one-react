@@ -1,10 +1,6 @@
 import { useEffect } from 'react';
+import JsPdf from './core/htmlPdf/JsPdf/JsPdf';
 // import './App.css'
-import Api from './core/Api/Api'
-import GoggleMap from './core/maps/GoggleMap/GoggleMap';
-import LeafletMap from './core/maps/GoggleMap/LeafletMap/LeafletMap';
-import NumberToWords from './core/NumberToWords/NumberToWords';
-import ItemsApp from './core/serverPractive/ItemsApp';
 
 function App() {
 
@@ -25,7 +21,24 @@ function App() {
       {/* <GoggleMap/> */}
       {/* <LeafletMap /> */}
       {/* <NumberToWords /> */}
-      <ItemsApp/>
+      {/* <ItemsApp/> */}
+      {/* <QrScan /> */}
+      {/* <DocumentPreview /> */}
+      {/* <PrintPdfNew /> */}
+      {/* <ExampleContainer  htmlContent={template} /> */}
+      {/* <HtmlToPdf
+        htmlContent={template}
+        fileName="my-document.pdf"
+      /> */}
+
+      {/* <HtmlToPdfButton /> */}
+
+      {/* <PagedHtmlToPdf /> */}
+
+      {/* <JsPdf /> */}
+
+
+
     </>
   )
 }
